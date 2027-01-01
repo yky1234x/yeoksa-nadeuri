@@ -3,7 +3,7 @@ const $ = (id) => document.getElementById(id);
 const isOpen = Object.values(CONFIG.booking).some(Boolean);
 
 // ---------- 버전 표시와 자동 새로고침 (VER는 release.sh 가 바꿉니다) ----------
-const VER = "202701011733";
+const VER = "202701012226";
 $("ver").textContent = `버전 ${+VER.slice(4, 6)}월 ${+VER.slice(6, 8)}일 ${VER.slice(8, 10)}:${VER.slice(10, 12)}`;
 async function refreshIfOld() {
   if (document.hidden || layer) return;
